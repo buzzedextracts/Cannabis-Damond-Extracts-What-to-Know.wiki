@@ -1,4 +1,6 @@
+# Cannabis Damond Extracts  | What to Know
 
+By buzzedextracts
 
 The use of cannabis in medicine and other pharmaceutical products is on the rise and many people are trying to discover how it works. It is reported that cannabis contains powerful antioxidants that can help fight disease and aging. Scientists at the University of Glasgow published their findings in the peer-reviewed Journal of Public Health after conducting qualitative surveys with a local sample of adults in Glasgow. They found that the extracts of cannabis had positive effects on a number of health aspects including: pain relief, reduction of appetite, better sleep, decreased anxiety and memory loss, better concentration and reduced depression.
 
